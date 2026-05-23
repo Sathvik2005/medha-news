@@ -1,0 +1,57 @@
+node_modules/
+.next/
+dist/
+build/
+coverage/
+/.env
+.env.local
+.env.*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.DS_Store
+Thumbs.db
+*.log
+/.vscode/
+/.idea/
+/.cache/
+*.tgz
+package-lock.json
+/.parcel-cache/
+/.pnp/
+/.pnp.js
+/.husky/_/# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# local env files
+.env*.local
+.env
+.env.example
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
